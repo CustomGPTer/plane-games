@@ -10,7 +10,31 @@
 
 ## About Plane Games
 
-Plane Games has thirty-seven games for one phone or up to four linked together, made to work with no internet, and card tables of nine with friends joining from a web browser. Pool, air hockey, chess, poker, Shithead, battleships and more, with computer players to fill any seat.
+Plane Games has twenty-six games for one phone or up to four linked together, made to work with no internet. Pool, chess, poker, brag, battleships, ludo and more, with computer players to fill any seat.
+
+### The games
+
+- **Twenty-six of them:** Board: chess, draughts, backgammon, dominoes, battleships, Connect 4, reversi, noughts and crosses, ludo, snakes and ladders, dots and boxes. Cards: Texas Hold'em, three card brag, snap, pontoon, solitaire, FreeCell and spider. Arcade: 9-ball and 8-ball pool. Puzzles: sudoku, minesweeper, 2048, hangman, code breaker and 120 chess puzzles.
+- **Up to four phones:** Ludo, snakes and ladders, dots and boxes, dominoes, Hold'em and brag on up to four phones, two to six seats.
+- **One phone too:** Pass and play on one phone, or play the computer at five levels, each with its own named players.
+
+### Fair play
+
+- **Private cards:** Your hand and your tiles show only on your phone.
+- **No cheating:** Dice and shuffles are made by every phone together, and fleets and words are checked at the end.
+- **Head starts and clocks:** Give a weaker player a head start, or play against the clock.
+
+### Keeping score
+
+- **Tallies:** Won, lost and drawn, for each person you play.
+- **Replays:** Watch the last forty games back, move by move.
+- **Continue later:** A part-played game waits for you, on every phone.
+
+### Made for travel
+
+- **Flight mode:** Switch flight mode on, then Bluetooth back on, and you can still play.
+- **Send the app:** Pass the app itself to a friend's phone, phone to phone.
+- **Backup:** Save a file with your tallies and bring it back on a new phone.
 
 ## Download the Plane Games APK
 
