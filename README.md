@@ -2,7 +2,7 @@
 
 <h1 align="center">Plane Games</h1>
 
-<p align="center"><b>Twenty-six games for up to four phones, with no internet.</b><br>A free Android app. No adverts, no tracking.</p>
+<p align="center"><b>Thirty-seven games for up to four phones, with no internet.</b><br>A free Android app. No adverts, no tracking.</p>
 
 <p align="center"><a href="https://torusapps.com/plane-games/"><b>Download Plane Games APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/plane-games/privacy/">Privacy policy</a></p>
 
@@ -10,7 +10,7 @@
 
 ## About Plane Games
 
-Plane Games has twenty-six games for one phone or up to four linked together, made to work with no internet. Pool, chess, poker, brag, battleships, ludo and more, with computer players to fill any seat.
+Plane Games has thirty-seven games for one phone or up to four linked together, made to work with no internet, and card tables of nine with friends joining from a web browser. Pool, air hockey, chess, poker, Shithead, battleships and more, with computer players to fill any seat.
 
 ## Download the Plane Games APK
 
